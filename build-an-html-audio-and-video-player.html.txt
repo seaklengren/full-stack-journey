@@ -1,0 +1,30 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Audio and Video Lab</title>
+</head>
+  <h1>What is the map medthod?</h1>
+  <!-- h1 should stay outsite the head element -->
+<body>
+
+<section>
+  <h2>Coding Music</h2>
+  <video width="640" height="360" controls>
+    <source src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4" type ="video/mp4">
+  </video>
+</section>
+
+<section>
+  <h2>Love music</h2>
+<audio controls loop src="https://cdn.freecodecamp.org/curriculum/js-music-player/sailing-away.mp3">
+</audio>
+</section>
+</body>
+</html>
+
+** end of index.html **
+
