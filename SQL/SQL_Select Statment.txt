@@ -1,0 +1,16 @@
+CREATE TABLE Students (
+    StudentID INT PRIMARY KEY,
+    FirstName VARCHAR(50),
+    LastName VARCHAR(50),
+    Course VARCHAR(50),
+    GPA DECIMAL(3, 2),
+    EnrollmentDate DATE
+);
+
+INSERT INTO Students (StudentID, FirstName, LastName, Course, GPA, EnrollmentDate)
+VALUES
+(1, 'John', 'Doe', 'HR', 3.00, '2020-01-15'),
+(2, 'Jane', 'Smith', 'Finance', 3.50, '2019-03-23'),
+(3, 'Alice', 'Johnson', 'IT', 3.80, '2021-07-10'),
+(4, 'Bob', 'Brown', 'Marketing', 3.20, '2018-09-30'),
+(5, 'Charlie', 'Davis', 'IT', 3.70, '2022-02-20');
