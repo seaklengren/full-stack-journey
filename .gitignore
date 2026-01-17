@@ -1,0 +1,10 @@
+# Ignore Node dependencies
+node_modules/
+
+# Ignore lock file
+package-lock.json
+
+# Ignore main config file (not recommended)
+package.json
+
+
