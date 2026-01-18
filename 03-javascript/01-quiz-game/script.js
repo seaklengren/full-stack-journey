@@ -1,8 +1,8 @@
-
+// Quiz Game Project
 //ctrl + ` --> this is to show or hide the terminal
- 
+// 1. Install, npm install prompt-sync. This is similare to input() in python.
 // Question 1
-const promt = require("prompt-sync")(); // 1. Install, npm install prompt-sync. This is similare to input() in python.
+const promt = require("prompt-sync")(); // 
 // it allows user to input the information.
 console.log("Welocome to QUIZ GAME!!!"); // console.log is similare to print in python.
 let correctAnswers = 0;
