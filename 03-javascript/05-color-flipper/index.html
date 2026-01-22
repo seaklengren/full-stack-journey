@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Flipper</title>
+    <style>
+        h1 {
+            text-align: left;
+            font-size: 45px;
+            font:bold
+        }
+       #green {
+        background-color: green;
+       } 
+       #red {
+        background-color:red
+       }
+       #blue {
+        background-color: blue;
+       }
+       button {
+        border-radius: 5px;
+        width: 120px;
+        height: 40px;
+        margin: 5px; /* determine how each button far apart */
+        font-weight: bold;
+        font-size: 16px;}
+        .button-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            width: max-content
+        }
+        </style>
+</head>
+    <h1>Color Flipper</h1>
+    <div class="button-container">
+        <button id="green" onclick="setColor('green')">Green</button>
+        <button id="red" onclick="setColor('red')">Red</button>
+        <button id="blue" onclick="setColor('blue')">Blue</button>
+        <button id="random" onclick="randomColor()">RandomColor</button>
+        <script src="index.js"></script>
+    </div>
+<body>
+    
+</body>
+</html>
