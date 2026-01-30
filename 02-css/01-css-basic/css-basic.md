@@ -35,3 +35,4 @@ This section learn how to link CSS with HTML file. There is inline, external...
 # To comback and review.
 
 ### 6. What Are the Different Types of CSS Combinators?
+### 7. What are the between Inline and Block-Level Elements in CSS?

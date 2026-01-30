@@ -1,0 +1,31 @@
+body {
+  background: rosybrown;
+  font-family: Arial, sans-serif;
+}
+
+.business-card {
+  width: 300px; 
+  background-color: green;
+  padding: 20px;
+  text-align: center;
+  font-size: 16px;
+  margin: auto;
+  margin-top: 100px;
+  
+}
+.profile-image {
+  max-width: 100%
+}
+
+p {
+  margin-top: 5px;
+  margin-bottom: 5px
+}
+
+a {
+  text-decoration: none;
+}
+
+a img {
+  border: 0;
+}
